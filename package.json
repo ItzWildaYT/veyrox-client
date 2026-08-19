@@ -1,8 +1,9 @@
 {
   "name": "veyrox-client",
   "productName": "VeyroxClient",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "VeyroxClient for Bloxd",
+  "author": "BloxdVeyrox",
   "main": "main/main.js",
   "private": true,
   "scripts": {
@@ -13,7 +14,8 @@
     "dist:dir": "electron-builder --dir"
   },
   "dependencies": {
-    "electron-updater": "^6.6.2"
+    "electron-updater": "^6.6.2",
+    "gh": "^2.8.9"
   },
   "devDependencies": {
     "electron": "^41.0.0",
