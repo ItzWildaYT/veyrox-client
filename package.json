@@ -1,0 +1,66 @@
+{
+  "name": "veyrox-client",
+  "productName": "VeyroxClient",
+  "version": "1.0.0",
+  "description": "VeyroxClient for Bloxd",
+  "main": "main/main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "build": "electron-builder",
+    "dist": "electron-builder --win nsis",
+    "dist:dir": "electron-builder --dir"
+  },
+  "dependencies": {
+    "electron-updater": "^6.6.2"
+  },
+  "devDependencies": {
+    "electron": "^41.0.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.veyrox.client",
+    "productName": "VeyroxClient",
+    "artifactName": "VeyroxClient-Setup-${version}.${ext}",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main/**/*",
+      "preload/**/*",
+      "renderer/**/*",
+      "optimizer/**/*",
+      "assets/**/*",
+      "package.json"
+    ],
+    "asar": true,
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "VeyroxClient"
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "ItzWildaYT",
+        "repo": "veyrox-client",
+        "releaseType": "release"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#08090d">
+    <title>VeyroxClient</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="noise"></div>
+    <main class="launcher">
+        <section class="hero">
+            <div class="brand-mark">
+                <img src="../assets/icon.png" alt="Veyrox">
+            </div>
+            <div class="eyebrow">VEYROX CLIENT</div>
+            <h1>Play <span>better.</span></h1>
+            <p>Performance tools, capture, overlays and a cleaner Bloxd experience in one client.</p>
+            <div class="actions">
+                <button class="primary" id="play">LAUNCH BLOXD</button>
+                <button class="secondary" id="fullscreen">FULLSCREEN</button>
+            </div>
+        </section>
+        <section class="dashboard">
+            <div class="card performance-card">
+                <div class="card-top">
+                    <div>
+                        <div class="label">PERFORMANCE</div>
+                        <h2>Choose your profile</h2>
+                    </div>
+                    <div class="live-dot"></div>
+                </div>
+                <div class="profiles">
+                    <button data-mode="maxfps" class="profile active"><strong>MAX FPS</strong><span>Lowest overhead</span></button>
+                    <button data-mode="competitive" class="profile"><strong>COMPETITIVE</strong><span>Latency focused</span></button>
+                    <button data-mode="balanced" class="profile"><strong>BALANCED</strong><span>Everyday play</span></button>
+                    <button data-mode="quality" class="profile"><strong>QUALITY</strong><span>Visual quality</span></button>
+                </div>
+            </div>
+            <div class="grid">
+                <div class="card small"><div class="label">CAPTURE</div><h3>30s clips</h3><p>Save the latest moment with a keybind.</p></div>
+                <div class="card small"><div class="label">OVERLAYS</div><h3>FPS + CPS</h3><p>Toggle lightweight live counters.</p></div>
+                <div class="card small"><div class="label">POPUPS</div><h3>LOGIN READY</h3><p>OAuth and sign-in windows are supported.</p></div>
+                <div class="card small"><div class="label">CONTROLS</div><h3>ALT + F1</h3><p>Open the Veyrox control center in-game.</p></div>
+            </div>
+            <div class="footer-row">
+                <button id="recordings">OPEN RECORDINGS</button>
+                <button id="clips">OPEN CLIPS</button>
+                <button id="data">OPEN CLIENT DATA</button>
+                <span id="version">VEYROX</span>
+            </div>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
